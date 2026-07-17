@@ -1,0 +1,11 @@
+# MATLAB and Simulink temporary files
+*.asv
+*.slxc
+*.autosave
+slprj/
+*.mex*
+*.mat
+
+# OS generated files
+.DS_Store
+Thumbs.db
